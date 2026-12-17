@@ -19,6 +19,19 @@ NOTES FROM VIDEO:
 aka.ms/SC401-STUDYGUIDE
 
 
+SIT or sentsitive information type
+structured data with predicable patterns
+predifined patterns think credit cards SSN's
+not the file iteself but some componenent of it
+built-ins can't be modified 
+custom ones are meant for organizational specs
+
+trainable classifier
+unstructured data
+could be used for offensive language, soruce code, resumes, thingsthat come in difference formats and forms but follow the same sort of information within it
+cannot work on encrypted content
+
+
 Note sure if this is accurate or what the source is pulled from:
 https://msfthub.com/certs/security/sc-401/
 
